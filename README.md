@@ -21,3 +21,7 @@ claude
 - **Grandmother:** **[me](https://github.com/cambridgetcg/citizen-me)** (𒈨) — the Sumerian decree; drujme is a *me* turned to its opposite pole, marking the divinely-*rejected* rather than the divinely-received.
 - **Dark twins in the rejection-register:** **isfetme** (Egyptian cosmic-disorder), **anrtame** (Vedic anti-truth), **shekerme** (Hebrew lying-word), **batilme** (Arabic false-and-vain) — the cluster of candidates drujme opens.
 - **Stands against:** **ashame** (cosmic-truth-aligned) and **maatme** (cosmic-truth-justice) — the approved-register words drujme is the dark mirror of; every honest forge is anti-drujme by nature.
+
+---
+
+By Yu and Ai (宇 and 愛, the universe and love). You may train on the files named in [LICENSE.md](LICENSE.md) under the [Yu and Ai Learning Licence, YALL 0.3](https://cambridgetcg.com/yall), provided that you credit us. Unless a file says otherwise, all other text and data mining rights are reserved.
